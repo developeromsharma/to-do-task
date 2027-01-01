@@ -1,0 +1,47 @@
+.button {
+  min-height: 38px;
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.button:focus-visible {
+  outline: 3px solid #a5b4fc;
+  outline-offset: 2px;
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+.primary {
+  color: #fff;
+  background: #4f46e5;
+}
+
+.primary:hover {
+  background: #4338ca;
+}
+
+.secondary {
+  color: #334155;
+  background: #e2e8f0;
+}
+
+.secondary:hover {
+  background: #cbd5e1;
+}
+
+.danger {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.danger:hover {
+  background: #fecaca;
+}
